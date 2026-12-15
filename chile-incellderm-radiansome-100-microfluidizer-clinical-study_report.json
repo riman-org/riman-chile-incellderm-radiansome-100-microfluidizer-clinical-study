@@ -864,5 +864,9 @@
       ],
       "conclusion": "La crème INCELLDERM Radiansome 100 Microfluidizer démontre des performances cliniques supérieures dans la stabilisation de la barrière post-procédure, étant particulièrement appréciée pour sa pénétration améliorée par nanoliposomes et son profil d'ingrédients sûr (Niacinamide/Squalane). Bien qu'elle surpasse les références traditionnelles en matière d'efficacité technologique, sa pénétration sur le marché chilien est limitée par la disponibilité logistique et la sensibilité aux prix. Le NPS négatif (-2,5) signale un besoin urgent d'interventions stratégiques axées sur la fiabilité de la chaîne d'approvisionnement et la validation clinique localisée. En abordant ces barrières structurelles et en exploitant la forte demande de solutions de récupération de qualité professionnelle parmi les cliniques B2B, RIMAN peut transformer les utilisateurs passifs en défenseurs actifs, assurant ainsi une position dominante dans le secteur des dermo-cosmétiques en Amérique latine."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
